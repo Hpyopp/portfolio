@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #facc15;
+  font-weight: 600;
+}
+
+.desc {
+  max-width: 600px;
+  margin: 20px auto;
+  color: #cbd5f5;
+}
+
+.hero-actions {
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #fff;
+  border: 1px solid #334155;
+}
+
+.btn.primary {
+  background: #facc15;
+  color: #000;
+  font-weight: bold;
+}
+
+.featured {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.project-card {
+  background: #111827;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.project-card.large {
+  display: flex;
+  gap: 20px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.project-card.large img {
+  max-width: 350px;
+}
+
+.tech {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin: 10px 0;
+}
+
+.projects-grid {
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+}
